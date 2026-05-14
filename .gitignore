@@ -1,0 +1,89 @@
+# ============================================================
+#  .gitignore — Next.js SaaS Analytics Dashboard
+#  Stack: Next.js · React · TypeScript · Tailwind CSS · Vercel
+# ============================================================
+
+# ----- Dependencies -----
+node_modules/
+.pnp/
+.pnp.js
+
+# ----- Next.js Build Outputs -----
+.next/
+out/
+build/
+dist/
+
+# ----- Environment & Secrets -----
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Google Sheets API credentials & service-account keys
+credentials.json
+token.json
+service-account*.json
+*.p12
+*.pem
+
+# ----- Logs & Debugging -----
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+lerna-debug.log*
+
+# ----- OS-Generated Files -----
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ----- IDE / Editor Files -----
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ----- Temporary & Cache Files -----
+*.tmp
+*.swp
+*.swo
+*.bak
+.cache/
+.turbo/
+.vercel/
+
+# ----- Testing & Coverage -----
+coverage/
+.nyc_output/
+*.lcov
+jest-results/
+
+# ----- TypeScript -----
+*.tsbuildinfo
+next-env.d.ts
+
+# ----- Uploaded & Generated Datasets -----
+uploads/
+temp/
+tmp/
+*.csv
+*.xlsx
+*.xls
+
+# ----- Miscellaneous -----
+*.pid
+*.seed
+*.pid.lock
+.eslintcache
+.stylelintcache
+*.log
